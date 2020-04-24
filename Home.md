@@ -22,5 +22,6 @@ Once the serum is injected, the Ressurection Nuclei will appear in the colonist'
 - Dying on the worldmap does not trigger Regeneration. Working on a Transpiler patch to handle this.
 - Resurrection death still triggers the 'X has died' message. Working on a Transpiler patch to handle this.
 - Bionic and implant attachments remain attached. Working on a Mod Settings class to handle this as an optional toggle.
+- No compatiblity testing has been performed, however Death Rattle and other death relates Harmony patched mods may be affected by this mod.
 
 _I don't plan on bringing any other Doctor Who related functionality into this mod_
