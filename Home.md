@@ -19,6 +19,7 @@ Warning - Regenerating will consume any implants, prosthetics or bionics (includ
 
 Once the serum is injected, the Ressurection Nuclei will appear in the colonist's health tab. On death, that colonist will automatically resurrect, but won't be the same ever again...
 ![](https://i.imgur.com/Uw4M1bO.png)
+- Does this differ from the Resurrection Mech Serum? Yes - whilst 1 resurrection mech serum brings a colonist back to life, fully intact, this does the same - however it will automatically trigger 12 times, giving your colonist that near immortality you're craving
 - Dying on the worldmap does not trigger Regeneration. Working on a Transpiler patch to handle this.
 - Resurrection death still triggers the 'X has died' message. Working on a Transpiler patch to handle this.
 - Bionic and implant attachments remain attached. Working on a Mod Settings class to handle this as an optional toggle.
