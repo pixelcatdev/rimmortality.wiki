@@ -5,7 +5,7 @@ Inspired by the regeneration ability of the Time Lords from Doctor Who, this Rim
 - A completely new, randomised physical appearance (Skin tone, Head and Body, Hair and Hair colour, 5% chance of gender swap)
 - Post-Regeneration sickness
 - Slight mood debuff
-- Slight social debuff with all related colonists (you'd feel slightly untrusting if you're sibling, spouse, child or parent suddenly morphed into a completely different person wouldn't you?)
+- Slight social debuff with all related colonists (you'd feel slightly untrusting if your sibling, spouse, child or parent suddenly morphed into a completely different person wouldn't you?)
 
 ![](https://i.gyazo.com/6d0d0874a7d9e2f97d7f74be4393475f.gif)
 
