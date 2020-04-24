@@ -17,4 +17,8 @@ Warning - Regenerating will consume any implants, prosthetics or bionics (includ
 
 Once the serum is injected, the Regeneration Nuclei will appear in the colonist's health tab. On death, that colonist will automatically resurrect, but won't be the same ever again...
 ![](https://i.imgur.com/Uw4M1bO.png)
+- Dying on the worldmap does not trigger Regeneration. Working on a Transpiler patch to handle this.
+- Resurrection death still triggers the 'X has died' message. Working on a Transpiler patch to handle this.
+- Bionic and implant attachments remain attached. Working on a Mod Settings class to handle this as an optional toggle.
+
 - I don't plan on bringing any other Doctor Who related functionality into this mod
