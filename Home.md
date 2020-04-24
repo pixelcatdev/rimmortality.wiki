@@ -7,6 +7,8 @@ Inspired by the regeneration ability of the Time Lords from Doctor Who, this Rim
 - Slight mood debuff
 - Slight social debuff with all related colonists (you'd feel slightly untrusting if you're sibling, spouse, child or parent suddenly morphed into a completely different person wouldn't you?)
 
+![](https://i.gyazo.com/6d0d0874a7d9e2f97d7f74be4393475f.gif)
+
 In short, any colonist injected with the Regeneration Nuclei will auto-resurrect at the point of death 12 times!
 ![](https://i.imgur.com/1ZpzbpT.png)
 Warning - Regenerating will consume any implants, prosthetics or bionics (including Pyschic Implants)
