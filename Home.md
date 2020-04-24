@@ -2,7 +2,7 @@
 
 Inspired by the regeneration ability of the Time Lords from Doctor Who, this Rim-lore friendly adaptation allows you to research and create a regeneration serum that will allow your colonists to cheat death 12 times, but at the following costs;
 - A new set of randomised traits
-- A completely new physical appearance (Skin tone, Head and Body, Hair and Hair colour, 5% chance of gender swap)
+- A completely new, randomised physical appearance (Skin tone, Head and Body, Hair and Hair colour, 5% chance of gender swap)
 - Post-Regeneration sickness
 - Slight mood debuff
 - Slight social debuff with all related colonists (you'd feel slightly untrusting if you're sibling, spouse, child or parent suddenly morphed into a completely different person wouldn't you?)
