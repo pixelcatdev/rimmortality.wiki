@@ -11,11 +11,11 @@ In short, any colonist injected with the Regeneration Nuclei will auto-resurrect
 ![](https://i.imgur.com/1ZpzbpT.png)
 Warning - Regenerating will consume any implants, prosthetics or bionics (including Pyschic Implants)
 
-- Research the Regeneration Serum Technology
-- Craft a Regeneration Serum from x1 Mech Resurrector Serum, x1 Mech Healer Serum, x2 Neutroamine at a Drugs Lab
-- Add an operation to the target colonist to inject the serum
+- Research the Super-Ressurection Serum Technology
+- Craft a Super-Ressurection Serum from x1 Mech Resurrector Serum, x1 Mech Healer Serum, x2 Neutroamine at a Drugs Lab
+- Add a medical operation to the target colonist to inject the serum
 
-Once the serum is injected, the Regeneration Nuclei will appear in the colonist's health tab. On death, that colonist will automatically resurrect, but won't be the same ever again...
+Once the serum is injected, the Ressurection Nuclei will appear in the colonist's health tab. On death, that colonist will automatically resurrect, but won't be the same ever again...
 ![](https://i.imgur.com/Uw4M1bO.png)
 - Dying on the worldmap does not trigger Regeneration. Working on a Transpiler patch to handle this.
 - Resurrection death still triggers the 'X has died' message. Working on a Transpiler patch to handle this.
