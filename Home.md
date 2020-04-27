@@ -23,6 +23,7 @@ Once the serum is injected, the Ressurection Nuclei will appear in the colonist'
 - Does changing gender affect my romantic relationships? No - nor will it suddenly alter the sexual orientation of your colonist.
 - Known issue; Dying on the worldmap does not trigger Regeneration. Working on a Transpiler patch to handle this.
 - Known issue; Resurrection death still triggers the 'X has died' message. Working on a Transpiler patch to handle this.
+- Known issue; Facial Hair from other mods (e.g. Vanilla Hair Expanded) does not remove during regeneration (even if you swap gender). I'll be looking into compatibility patching after the other points have been fixed.
 - Bionic and implant attachments remain attached. Working on a Mod Settings class to handle this as an optional toggle.
 - No compatiblity testing has been performed, however Death Rattle and other death relates Harmony patched mods may be affected by this mod.
 
